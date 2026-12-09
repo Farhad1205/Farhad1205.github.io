@@ -1,0 +1,4 @@
+IMPORTANT: Upload the CONTENTS of this folder to the ROOT of the GitHub repository.
+Do not upload the outer folder as a subfolder.
+The repository root must directly contain index.html, about.html, projects.html, 404.html, css/, js/, and assets/.
+Replace the previous css/style.css and HTML files.

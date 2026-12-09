@@ -1,0 +1,1 @@
+(() => {document.querySelectorAll('.skill-node').forEach((node)=>node.addEventListener('click',()=>{const open=node.getAttribute('aria-expanded')==='true';node.setAttribute('aria-expanded',String(!open));if(!open)window.FarhadProgress?.addXP(2,'Skill explored');}));})();

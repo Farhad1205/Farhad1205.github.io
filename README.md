@@ -1,9 +1,15 @@
 # Farhad Orujov — Personal Portfolio
 
-A static personal portfolio website for the SITE 1101 course at ADA University. The site is built with HTML, CSS, and vanilla JavaScript and is intended for GitHub Pages.
+A responsive, static portfolio for the SITE 1101 course. Built with HTML, CSS, and vanilla JavaScript. No build step, npm, backend, or external library is required.
 
-## Project structure
+## Pages and features
+- Home: introduction, personal tagline, and highlights.
+- About: biography, education, skills, awards, languages, and quest timeline.
+- Projects: Logic Gates, Hour of Code at MAX College, and Robotics Route Challenge, with the supplied photos and video links.
+- Dark/light theme, small XP explorer system, achievements, skill reveal cards, command palette (`Ctrl/Cmd + K`), hidden command (`sudo hire farhad`), and a small logic-gate puzzle.
+- Responsive layout, keyboard focus styles, skip link, and reduced-motion support.
 
+## Structure
 ```text
 .
 ├── index.html
@@ -14,54 +20,40 @@ A static personal portfolio website for the SITE 1101 course at ADA University. 
 ├── css/
 │   └── style.css
 ├── js/
-│   └── theme.js
-└── assets/
-    └── images/
-        ├── profile-placeholder.svg
-        ├── project1-1.jpg
-        ├── project1-2.jpg
-        ├── project2-1.jpg
-        ├── project2-2.jpg
-        ├── project3-1.jpg
-        ├── project3-2.jpg
-        └── project3-3.jpg
+│   ├── theme.js
+│   ├── gamification.js
+│   ├── skill-tree.js
+│   ├── minigame.js
+│   ├── command-palette.js
+│   └── easter-egg.js
+└── assets/images/
+    ├── profile-placeholder.svg
+    ├── project1-1.jpg
+    ├── project1-2.jpg
+    ├── project2-1.jpg
+    ├── project2-2.jpg
+    ├── project3-1.jpg
+    ├── project3-2.jpg
+    └── project3-3.jpg
 ```
 
-## Current foundation (Phase 1)
-
-- Shared responsive navigation and footer on every page
-- GitHub and LinkedIn profile links (no email address is published)
-- Dark theme by default with a light/dark switcher
-- Theme preference saved locally when browser storage is available
-- Accessible skip link, keyboard focus states, and reduced-motion support
-- Separate CSS, JavaScript, and image folders
-- Custom 404 page
-- Relative paths for GitHub Pages compatibility
-
 ## Run locally
+Open `index.html` in a modern browser. No installation is needed.
 
-No installation or build step is required. Open `index.html` in a browser. The project uses no external libraries or CDNs.
+## Deploy to GitHub Pages
+1. Open the repository `Farhad1205/Farhad1205.github.io`.
+2. Upload the **contents** of this folder to the repository root (not the containing folder itself). Replace existing files when prompted.
+3. Commit the changes to the `main` branch.
+4. Open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
+5. Wait for the Pages deployment to finish, then open `https://farhad1205.github.io/`.
 
-## Deploy with GitHub Pages
+All local links and asset references use relative paths. Keep file and folder names exactly as shown because GitHub Pages is case-sensitive.
 
-This repository is named `Farhad1205.github.io`, matching the GitHub user-site naming convention. The expected public website address is `https://farhad1205.github.io/`.
-
-1. Open the repository on GitHub.
-2. Select **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch** if it is not already selected.
-4. Select the `main` branch and the `/(root)` folder, then save.
-5. After the deployment succeeds, open the published site link shown on the Pages settings screen.
-
-## Before final publication
-
-- [ ] Replace `assets/images/profile-placeholder.svg` with the real profile photo as `assets/images/profile.jpg` and update the Home page image reference.
-- [ ] Complete the Home page content (Phase 2).
-- [ ] Complete the About page, skills, and quest timeline (Phase 3).
-- [ ] Complete all three project descriptions, galleries, and video links (Phase 4).
-- [ ] Add XP, achievements, command palette, Easter egg, and logic-gate mini-game (Phase 5).
-- [ ] Complete accessibility, responsive, performance, and link checks (Phase 6).
-- [ ] Verify the public GitHub Pages deployment (Phase 7).
+## Before final submission
+- [ ] Replace `assets/images/profile-placeholder.svg` with your own photo saved as `profile.jpg`; then change the Home page image `src` to `assets/images/profile.jpg` and update its alt text.
+- [ ] Check every page on desktop and mobile.
+- [ ] Confirm all three project videos and social links open correctly.
+- [ ] Check the browser console for errors.
 
 ## Privacy
-
-The website does not publish Farhad's email address.
+No email address is displayed on the website.
