@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+<title id="title">Profile photo placeholder</title>
+<desc id="desc">Temporary placeholder. Replace with Farhad's profile photo before publishing.</desc>
+<rect width="600" height="600" fill="#10232b"/>
+<circle cx="300" cy="220" r="105" fill="#1b4652"/>
+<path d="M105 560c18-120 88-185 195-185s177 65 195 185" fill="#1b4652"/>
+<text x="300" y="585" fill="#75f0e3" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">PROFILE PHOTO TODO</text>
+</svg>
