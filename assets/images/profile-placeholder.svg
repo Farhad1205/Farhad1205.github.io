@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="t d">
+<title id="t">Farhad Orujov profile image placeholder</title>
+<desc id="d">Temporary avatar illustration to be replaced with Farhad's own profile photograph.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173a43"/><stop offset="1" stop-color="#071116"/></linearGradient></defs>
+<rect width="640" height="640" rx="40" fill="url(#g)"/><circle cx="320" cy="236" r="118" fill="#55e6dc" opacity=".17"/><path d="M112 590c22-145 96-218 208-218s186 73 208 218" fill="#55e6dc" opacity=".17"/><circle cx="320" cy="236" r="91" fill="none" stroke="#83fff4" stroke-width="5" opacity=".8"/><path d="M153 575c22-111 81-166 167-166s145 55 167 166" fill="none" stroke="#83fff4" stroke-width="5" opacity=".8"/><text x="320" y="613" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#bafbf5">ADD profile.jpg</text>
+</svg>
